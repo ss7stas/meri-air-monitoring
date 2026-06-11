@@ -1,0 +1,12 @@
+.pio/
+.vscode/
+build/
+dist/
+*.bin
+*.elf
+*.map
+*.hex
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
